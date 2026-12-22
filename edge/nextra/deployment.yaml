@@ -30,7 +30,7 @@ spec:
                 topologyKey: "kubernetes.io/hostname"
       containers:
         - name: nextra-container
-          image: idoyo7/nextra-blog:cc53a1
+          image: idoyo7/nextra-blog:5a08f3
           resources:
             requests:
               cpu: "250m"
