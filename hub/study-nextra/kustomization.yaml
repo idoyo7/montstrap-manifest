@@ -8,4 +8,4 @@ resources:
   # - monitor.yaml
 images:
   - name: ghcr.io/idoyo7/study-nextra
-    newTag: "f7ac06"
+    newTag: "7689ee"
