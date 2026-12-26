@@ -30,7 +30,7 @@ spec:
                 topologyKey: "kubernetes.io/hostname"
       containers:
         - name: jekyll-container
-          image: montkim9/jekyll:8ef5cb
+          image: montkim9/jekyll:9db26d
           resources:
             requests:
               cpu: "250m"
