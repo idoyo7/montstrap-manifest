@@ -1,0 +1,11 @@
+# 노드 drain 이나 descheduler 가 파드를 내릴 때 한 번에 하나만 내리게 한다.
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: jekyll
+  namespace: jekyll
+spec:
+  maxUnavailable: 1
+  selector:
+    matchLabels:
+      app: jekyll
