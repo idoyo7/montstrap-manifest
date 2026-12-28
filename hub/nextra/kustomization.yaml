@@ -8,4 +8,4 @@ resources:
   - monitor.yaml
 images:
   - name: idoyo7/nextra-blog
-    newTag: "17c45e"
+    newTag: "fad687"
