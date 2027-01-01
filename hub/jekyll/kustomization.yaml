@@ -8,4 +8,4 @@ resources:
   - monitor.yaml
 images:
   - name: montkim9/jekyll
-    newTag: "9db26d"
+    newTag: "374df6"
