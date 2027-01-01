@@ -8,4 +8,4 @@ resources:
   - monitor.yaml
 images:
   - name: ghcr.io/idoyo7/study-hugo
-    newTag: "4099ac"
+    newTag: "7b36c9"
