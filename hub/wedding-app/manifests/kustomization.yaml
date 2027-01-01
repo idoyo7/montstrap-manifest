@@ -8,4 +8,4 @@ resources:
   - monitor.yaml
 images:
   - name: montkim9/invi2
-    newTag: e5c3c4
+    newTag: 76a000

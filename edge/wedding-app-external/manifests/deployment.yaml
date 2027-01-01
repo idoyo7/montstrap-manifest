@@ -30,7 +30,7 @@ spec:
                 topologyKey: "kubernetes.io/hostname"
       containers:
         - name: wedding-invitation-external-container
-          image: montkim9/invi2:e5c3c4
+          image: montkim9/invi2:76a000
           resources:
             requests:
               cpu: "250m"
